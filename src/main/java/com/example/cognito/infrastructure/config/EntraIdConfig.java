@@ -10,10 +10,10 @@ import java.net.MalformedURLException;
 @Configuration
 public class EntraIdConfig {
 
-    @Value("${azure.activedirectory.client-id}")
+    @Value("${spring.security.oauth2.client.registration.azure.client-id}")
     private String clientId;
 
-    @Value("${azure.activedirectory.authority}")
+    @Value("${spring.security.oauth2.client.provider.azure.issuer-uri}")
     private String authority;
 
     @Bean

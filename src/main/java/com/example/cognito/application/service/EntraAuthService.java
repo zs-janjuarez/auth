@@ -4,6 +4,7 @@ import com.example.cognito.application.port.in.LoginUseCase;
 import com.example.cognito.application.port.out.IdentityProviderPort;
 import com.example.cognito.domain.model.AuthToken;
 import com.example.cognito.domain.model.UserCredentials;
+import lombok.NoArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Service;
