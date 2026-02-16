@@ -1,0 +1,15 @@
+com\example\cognito\application\service\EntraAuthService.class
+com\example\cognito\infrastructure\adapter\out\azure\EntraIdAdapter.class
+com\example\cognito\infrastructure\config\EntraIdConfig.class
+com\example\cognito\infrastructure\adapter\out\aws\CognitoAdapter.class
+com\example\cognito\infrastructure\config\OpenApiConfig.class
+com\example\cognito\application\service\AuthService.class
+com\example\cognito\domain\model\AuthToken.class
+com\example\cognito\CognitoHexApplication.class
+com\example\cognito\domain\model\AuthToken$AuthTokenBuilder.class
+com\example\cognito\infrastructure\adapter\in\web\EntraIdController.class
+com\example\cognito\application\port\out\IdentityProviderPort.class
+com\example\cognito\infrastructure\config\CognitoConfig.class
+com\example\cognito\domain\model\UserCredentials.class
+com\example\cognito\application\port\in\LoginUseCase.class
+com\example\cognito\infrastructure\adapter\in\web\AuthController.class

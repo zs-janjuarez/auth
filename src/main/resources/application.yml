@@ -1,0 +1,28 @@
+server:
+  port: 8080
+
+aws:
+  region: us-east-1
+  cognito:
+    client-id: ${COGNITO_CLIENT_ID:change-me}
+    user-pool-id: ${COGNITO_USER_POOL_ID:change-me}
+
+azure:
+  activedirectory:
+    client-id: ${AZURE_CLIENT_ID}
+    authority: https://login.microsoftonline.com/${AZURE_TENANT_ID:}/
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs

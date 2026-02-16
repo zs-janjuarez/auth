@@ -1,0 +1,4 @@
+com\example\cognito\infrastructure\adapter\in\web\AuthControllerTest.class
+com\example\cognito\infrastructure\adapter\out\azure\EntraIdAdapterTest.class
+com\example\cognito\application\service\AuthServiceTest.class
+com\example\cognito\infrastructure\adapter\out\aws\CognitoAdapterTest.class

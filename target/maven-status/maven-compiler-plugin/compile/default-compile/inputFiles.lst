@@ -1,0 +1,14 @@
+C:\Users\jjuarez\.gemini\antigravity\scratch\cognito-hex-service\src\main\java\com\example\cognito\application\port\in\LoginUseCase.java
+C:\Users\jjuarez\.gemini\antigravity\scratch\cognito-hex-service\src\main\java\com\example\cognito\application\port\out\IdentityProviderPort.java
+C:\Users\jjuarez\.gemini\antigravity\scratch\cognito-hex-service\src\main\java\com\example\cognito\application\service\AuthService.java
+C:\Users\jjuarez\.gemini\antigravity\scratch\cognito-hex-service\src\main\java\com\example\cognito\application\service\EntraAuthService.java
+C:\Users\jjuarez\.gemini\antigravity\scratch\cognito-hex-service\src\main\java\com\example\cognito\CognitoHexApplication.java
+C:\Users\jjuarez\.gemini\antigravity\scratch\cognito-hex-service\src\main\java\com\example\cognito\domain\model\AuthToken.java
+C:\Users\jjuarez\.gemini\antigravity\scratch\cognito-hex-service\src\main\java\com\example\cognito\domain\model\UserCredentials.java
+C:\Users\jjuarez\.gemini\antigravity\scratch\cognito-hex-service\src\main\java\com\example\cognito\infrastructure\adapter\in\web\AuthController.java
+C:\Users\jjuarez\.gemini\antigravity\scratch\cognito-hex-service\src\main\java\com\example\cognito\infrastructure\adapter\in\web\EntraIdController.java
+C:\Users\jjuarez\.gemini\antigravity\scratch\cognito-hex-service\src\main\java\com\example\cognito\infrastructure\adapter\out\aws\CognitoAdapter.java
+C:\Users\jjuarez\.gemini\antigravity\scratch\cognito-hex-service\src\main\java\com\example\cognito\infrastructure\adapter\out\azure\EntraIdAdapter.java
+C:\Users\jjuarez\.gemini\antigravity\scratch\cognito-hex-service\src\main\java\com\example\cognito\infrastructure\config\CognitoConfig.java
+C:\Users\jjuarez\.gemini\antigravity\scratch\cognito-hex-service\src\main\java\com\example\cognito\infrastructure\config\EntraIdConfig.java
+C:\Users\jjuarez\.gemini\antigravity\scratch\cognito-hex-service\src\main\java\com\example\cognito\infrastructure\config\OpenApiConfig.java
