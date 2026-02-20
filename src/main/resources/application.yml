@@ -2,15 +2,10 @@ server:
   port: 8080
 
 aws:
-  region: us-east-1
+  region: mx-central-1
   cognito:
-    client-id: ${COGNITO_CLIENT_ID:change-me}
-    user-pool-id: ${COGNITO_USER_POOL_ID:change-me}
-
-#azure:
-#  activedirectory:
-#    client-id: ${AZURE_CLIENT_ID}
-#    authority: https://login.microsoftonline.com/${AZURE_TENANT_ID:}/
+    client-id: ${COGNITO_CLIENT_ID}
+    user-pool-id: ${COGNITO_USER_POOL_ID}
 
 management:
   endpoints:
@@ -27,26 +22,10 @@ springdoc:
   api-docs:
     path: /v3/api-docs
 
-spring:
-  security:
-    oauth2:
-      client:
-        registration:
-          azure:
-            client-id: ${AZURE_CLIENT_ID}
-            client-secret: ${AZURE_CLIENT_SECRET}
-            scope:
-              - openid
-              - profile
-              - email
-              - https://graph.microsoft.com/User.Read
-        provider:
-          azure:
-            issuer-uri: https://login.microsoftonline.com/${AZURE_TENANT_ID}/v2.0
-
 logging:
   level:
-    org.springframework.security: ERROR
-    org.springframework.security.oauth2: ERROR
-    com.example: INFO
-    software.amazon.awssdk: DEBUG
+    root: INFO
+    com.example: DEBUG
+    org.springframework.security: INFO
+
+
